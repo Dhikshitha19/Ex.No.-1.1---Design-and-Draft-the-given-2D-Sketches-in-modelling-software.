@@ -1,4 +1,6 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+## NAME : DHIKSHITHA D R
+## DATE : 20/11/2026
 
 ## AIM
 
@@ -42,6 +44,8 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+[Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software..pdf](https://github.com/user-attachments/files/35562883/Ex.No.-1.1-Design.and.Draft.the.given.2D.Sketches.in.modelling.software.pdf)
+<img width="898" height="631" alt="image" src="https://github.com/user-attachments/assets/3ebc6d30-560c-4f00-8b94-fcc63804d1a1" />
 
 
 ## RESULT
